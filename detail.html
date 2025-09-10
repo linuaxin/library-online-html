@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>资源详情 - 浙江省图书馆</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/page/detail.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>浙江省文献信息资源共建共享平台</h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="detail.html" class="active">资源详情</a></li>
+                    <li><a href="form.html">我的图书馆</a></li>
+                    <li><a href="cart.html">阅读清单</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main class="main">
+        <div class="container">
+            <article class="resource-detail" id="bookDetail">
+                <!-- 书籍详情将动态生成 -->
+            </article>
+            
+            <section class="comments">
+                <h3>评论</h3>
+                <div class="comment-list" id="commentList">
+                    <!-- 评论列表将动态生成 -->
+                </div>
+                <form class="comment-form" id="commentForm">
+                    <textarea placeholder="请输入评论" required></textarea>
+                    <button type="submit">提交评论</button>
+                </form>
+            </section>
+        </div>
+    </main>
+    
+    <footer class="footer">
+        <div class="container">
+            <p>© 2024 浙江省文献信息资源共建共享平台 版权所有</p>
+            <p>地址：浙江省杭州市西湖区曙光路73号</p>
+        </div>
+    </footer>
+    
+    <script src="js/common.js"></script>
+    <script src="js/dom.js"></script>
+    <script src="js/page/detail.js"></script>
+</body>
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>线上图书 - 江西省图书馆</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/common.css">
+    <style>
+        .books-list-container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        
+        .page-title {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            color: #333;
+        }
+        
+        .books-filter {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .filter-btn {
+            padding: 0.5rem 1.5rem;
+            background-color: #f5f5f5;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .filter-btn.active {
+            background-color: #0066cc;
+            color: white;
+        }
+        
+        .books-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+        
+        .book-item {
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .book-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .book-cover {
+            height: 250px;
+            margin-bottom: 1rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        
+        .book-cover img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        
+        .book-item:hover .book-cover img {
+            transform: scale(1.05);
+        }
+        
+        .book-title {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+        
+        .book-title a {
+            color: #333;
+            text-decoration: none;
+        }
+        
+        .book-title a:hover {
+            color: #0066cc;
+            text-decoration: underline;
+        }
+        
+        .book-author {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .books-grid {
+                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            }
+            
+            .book-cover {
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+            <img src="asserts/images/logo.png" alt="江西省图书馆 logo">
+        </div>
+        <div class="user-phone" id="userPhoneDisplay"></div> <!-- 新增此行 -->
+        <nav class="main-nav">
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="resources.html" class="active">资源</a></li>
+                <li><a href="news.html">新闻</a></li>
+                <li><a href="login.html">登录</a></li>
+            </ul>
+        </nav>
+        <button class="hamburger">☰</button>
+    </header>
+
+    <main class="books-list-container">
+        <h1 class="page-title">馆藏图书列表</h1>
+        
+        <div class="books-filter">
+            <button class="filter-btn active">全部图书</button>
+            <button class="filter-btn">文学类</button>
+            <button class="filter-btn">科技类</button>
+            <button class="filter-btn">历史类</button>
+            <button class="filter-btn">艺术类</button>
+        </div>
+        
+        <div class="books-grid">
+            <!-- 图书1 -->
+            <div class="book-item">
+                <div class="book-cover">
+                    <a href="book-detail1.html">
+                        <img src="asserts/images/book1.jpg" alt="《平凡的世界》封面">
+                    </a>
+                </div>
+                <div class="book-title">
+                    <a href="book-detail1.html">平凡的世界</a>
+                </div>
+                <div class="book-author">路遥 著</div>
+            </div>
+            
+            <!-- 图书2 -->
+            <div class="book-item">
+                <div class="book-cover">
+                    <a href="book-detail2.html">
+                        <img src="asserts/images/book2.jpg" alt="《人生》封面">
+                    </a>
+                </div>
+                <div class="book-title">
+                    <a href="book-detail2.html">人生</a>
+                </div>
+                <div class="book-author">路遥 著</div>
+            </div>
+            
+            <!-- 图书3 -->
+            <div class="book-item">
+                <div class="book-cover">
+                    <a href="book-detail3.html">
+                        <img src="asserts/images/book3.jpg" alt="《白鹿原》封面">
+                    </a>
+                </div>
+                <div class="book-title">
+                    <a href="book-detail3.html">白鹿原</a>
+                </div>
+                <div class="book-author">陈忠实 著</div>
+            </div>
+            
+            <!-- 图书4 -->
+            <div class="book-item">
+                <div class="book-cover">
+                    <a href="book-detail4.html">
+                        <img src="asserts/images/book4.jpg" alt="《活着》封面">
+                    </a>
+                </div>
+                <div class="book-title">
+                    <a href="book-detail4.html">活着</a>
+                </div>
+                <div class="book-author">余华 著</div>
+            </div>
+            
+            <!-- 图书5 -->
+            <div class="book-item">
+                <div class="book-cover">
+                    <a href="book-detail5.html">
+                        <img src="asserts/images/book5.jpg" alt="《许三观卖血记》封面">
+                    </a>
+                </div>
+                <div class="book-title">
+                    <a href="book-detail5.html">许三观卖血记</a>
+                </div>
+                <div class="book-author">余华 著</div>
+            </div>
+            
+            <!-- 图书6 -->
+            <div class="book-item">
+                <div class="book-cover">
+                    <a href="book-detail6.html">
+                        <img src="asserts/images/book6.jpg" alt="《浮躁》封面">
+                    </a>
+                </div>
+                <div class="book-title">
+                    <a href="book-detail6.html">浮躁</a>
+                </div>
+                <div class="book-author">贾平凹 著</div>
+            </div>
+            
+            <!-- 图书7 -->
+            <div class="book-item">
+                <div class="book-cover">
+                    <a href="book-detail7.html">
+                        <img src="asserts/images/book7.jpg" alt="《红高粱家族》封面">
+                    </a>
+                </div>
+                <div class="book-title">
+                    <a href="book-detail7.html">红高粱家族</a>
+                </div>
+                <div class="book-author">莫言 著</div>
+            </div>
+            
+            <!-- 图书8 -->
+            <div class="book-item">
+                <div class="book-cover">
+                    <a href="book-detail8.html">
+                        <img src="asserts/images/book8.jpg" alt="《秦腔》封面">
+                    </a>
+                </div>
+                <div class="book-title">
+                    <a href="book-detail8.html">秦腔</a>
+                </div>
+                <div class="book-author">贾平凹 著</div>
+            </div>
+            
+            <!-- 图书9 -->
+            <div class="book-item">
+                <div class="book-cover">
+                    <a href="book-detail9.html">
+                        <img src="asserts/images/book9.jpg" alt="《兄弟》封面">
+                    </a>
+                </div>
+                <div class="book-title">
+                    <a href="book-detail9.html">兄弟</a>
+                </div>
+                <div class="book-author">余华 著</div>
+            </div>
+            
+            <!-- 图书10 -->
+            <div class="book-item">
+                <div class="book-cover">
+                    <a href="book-detail10.html">
+                        <img src="asserts/images/book10.jpg" alt="《在细雨中呼喊》封面">
+                    </a>
+                </div>
+                <div class="book-title">
+                    <a href="book-detail10.html">在细雨中呼喊</a>
+                </div>
+                <div class="book-author">余华 著</div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <p>江西省图书馆 © 2025 版权所有</p>
+            <p>地址：南昌市东湖区洪都北大道96号</p>
+        </div>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script>
+        // 图书分类筛选功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // 移除所有按钮的active类
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    // 给当前点击的按钮添加active类
+                    this.classList.add('active');
+                    
+                    // 这里可以添加实际的筛选逻辑
+                    // 目前只是演示UI效果
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+    

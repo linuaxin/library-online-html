@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>江西省图书馆 - 首页</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/page/index.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="asserts/images/logo.png" alt="江西省图书馆 logo">
+        </div>
+        <div class="user-phone" id="userPhoneDisplay"></div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html" class="active">首页</a></li>
+                <li><a href="resources.html">资源</a></li>
+                <li><a href="news.html">新闻</a></li>
+                <li><a href="login.html">登录</a></li>
+            </ul>
+        </nav>
+        <button class="hamburger">☰</button>
+    </header>
+
+    <main>
+        <section class="banner">
+            <div class="banner-slides">
+                <!-- 轮播图内容 -->
+            </div>
+        </section>
+
+        <section class="hot-books">
+            <h2>热门图书推荐</h2>
+            <div class="book-list" id="hotBookList">
+                <!-- 动态生成热门图书 -->
+            </div>
+        </section>
+
+        <section class="announcement">
+            <h2>最新公告</h2>
+            <ul>
+                <li><a href="news-detail1.html">江西省图书馆2025年暑期活动安排</a></li>
+                <li><a href="news-detail2.html">新馆区开放通知</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <p>江西省图书馆 © 2025 版权所有</p>
+            <p>地址：南昌市东湖区洪都北大道96号</p>
+        </div>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/dom.js"></script>
+    <script src="js/page/index.js"></script>
+</body>
+</html>

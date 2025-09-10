@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录 - 江西省图书馆</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/page/auth.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+        <img src="asserts/images/logo.png" alt="江西省图书馆 logo">
+        </div>
+        <div class="user-phone" id="userPhoneDisplay"></div>
+        <nav class="main-nav">
+
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="resources.html">资源</a></li>
+                <li><a href="news.html">新闻</a></li>
+                <li><a href="login.html" class="active">登录</a></li>
+            </ul>
+        </nav>
+        <button class="hamburger">☰</button>
+    </header>
+
+    <main class="auth-container">
+        <div class="auth-card">
+            <div class="auth-tabs">
+                <button class="auth-tab active">读者登录</button>
+            </div>
+
+            <div class="auth-form" id="account-form">
+                <h2>读者登录</h2>
+                <form id="account-form">
+                    <div class="form-group">
+                        <label for="idCard">身份证号</label>
+                        <input type="text" id="idCard" required placeholder="请输入18位身份证号">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">手机号</label>
+                        <input type="tel" id="phone" required placeholder="请输入手机号">
+                    </div>
+                    <div class="form-group">
+                        <label for="password">密码</label>
+                        <input type="password" id="password" required placeholder="请输入密码（身份证后 6 位）">
+                    </div>
+
+                    <div class="form-options">
+                        <label>
+                            <input type="checkbox"> 记住我
+                        </label>
+                        <a href="#" class="forgot-password">忘记密码？</a>
+                    </div>
+                    <button type="submit" class="auth-btn">登录</button>
+                </form>
+                <div class="auth-register">
+                    还没有账号？<a href="register.html">立即注册</a>
+                </div>
+            </div>
+
+
+        <div class="auth-info">
+            <h3>读者证办理说明</h3>
+            <ul>
+                <li>持本人有效身份证件（身份证、护照等）可到馆办理读者证</li>
+                <li>14周岁以下读者须由监护人陪同办理</li>
+                <li>读者证初始密码为身份证后6位（末位为X的请大写）</li>
+                <li>办理时间：周二至周日 9:00-17:00（法定节假日除外）</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <p>江西省图书馆 © 2025 版权所有</p>
+            <p>地址：南昌市东湖区洪都北大道96号</p>
+        </div>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/dom.js"></script>
+    <script src="js/page/login.js"></script>
+
+</body>
+</html>

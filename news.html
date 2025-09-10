@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新闻动态 - 江西省图书馆</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/page/news.css">
+</head>
+<body>
+    <header>
+            <img src="asserts/images/logo.png" alt="江西省图书馆 logo">
+        </div>
+        <div class="user-phone" id="userPhoneDisplay"></div> <!-- 新增此行 -->
+        <nav class="main-nav">
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="resources.html">资源</a></li>
+                <li><a href="news.html" class="active">新闻</a></li>
+                <li><a href="login.html">登录</a></li>
+            </ul>
+        </nav>
+        <button class="hamburger">☰</button>
+    </header>
+
+    <main>
+        <section class="news-header">
+            <h1>新闻动态</h1>
+            <p>了解江西省图书馆最新活动与资讯</p>
+        </section>
+
+        <section class="news-filter">
+            <div class="filter-group">
+                <span>分类：</span>
+                <button class="filter-active" data-category="all">全部</button>
+                <button data-category="activity">活动通知</button>
+                <button data-category="notice">馆内公告</button>
+                <button data-category="event">阅读活动</button>
+            </div>
+            <div class="search-box">
+                <input type="text" placeholder="搜索新闻..." id="newsSearch">
+                <button type="button" id="searchBtn">搜索</button>
+            </div>
+        </section>
+
+        <section class="news-list" id="newsContainer">
+            <!-- 新闻条目1 -->
+            <article class="news-item" data-category="activity">
+                <div class="news-img">
+                    <img src="images/news/news1.jpg" alt="2025年暑期活动">
+                </div>
+                <div class="news-content">
+                    <h2><a href="news-detail1.html">江西省图书馆2025年暑期活动安排</a></h2>
+                    <p class="news-meta">发布时间：2025-06-15 | 分类：活动通知</p>
+                    <p class="news-summary">为丰富广大读者的暑期生活，江西省图书馆将在2025年7月至8月期间举办系列阅读推广活动，包括青少年阅读夏令营、经典名著赏析、数字资源培训等...</p>
+                    <a href="news-detail1.html" class="read-more">阅读全文 →</a>
+                </div>
+            </article>
+
+            <!-- 新闻条目2 -->
+            <article class="news-item" data-category="notice">
+                <div class="news-img">
+                    <img src="images/news/news2.jpg" alt="新馆区开放">
+                </div>
+                <div class="news-content">
+                    <h2><a href="news-detail2.html">江西省图书馆新馆区开放通知</a></h2>
+                    <p class="news-meta">发布时间：2025-05-28 | 分类：馆内公告</p>
+                    <p class="news-summary">经过半年的筹备与建设，江西省图书馆新馆区将于2025年6月10日正式对外开放。新馆区位于主楼东侧，面积约5000平方米，新增阅览座位800个...</p>
+                    <a href="news-detail2.html" class="read-more">阅读全文 →</a>
+                </div>
+            </article>
+
+            <!-- 新闻条目3 -->
+            <article class="news-item" data-category="event">
+                <div class="news-img">
+                    <img src="images/news/news3.jpg" alt="世界读书日">
+                </div>
+                <div class="news-content">
+                    <h2><a href="news-detail3.html">2025年"世界读书日"系列活动圆满落幕</a></h2>
+                    <p class="news-meta">发布时间：2025-04-25 | 分类：阅读活动</p>
+                    <p class="news-summary">为迎接第28个"世界读书日"，我馆于4月20日至25日举办了以"阅读，让生活更美好"为主题的系列活动，包括图书漂流、作家见面会、亲子阅读工作坊等...</p>
+                    <a href="news-detail3.html" class="read-more">阅读全文 →</a>
+                </div>
+            </article>
+
+            <!-- 新闻条目4 -->
+            <article class="news-item" data-category="notice">
+                <div class="news-img">
+                    <img src="images/news/news4.jpg" alt="系统升级">
+                </div>
+                <div class="news-content">
+                    <h2><a href="news-detail4.html">关于图书馆管理系统升级的通知</a></h2>
+                    <p class="news-meta">发布时间：2025-03-10 | 分类：馆内公告</p>
+                    <p class="news-summary">为提升服务质量，我馆将于2025年3月20日至22日进行管理系统升级。升级期间，部分服务将受到影响，包括自助借还、馆藏查询等...</p>
+                    <a href="news-detail4.html" class="read-more">阅读全文 →</a>
+                </div>
+            </article>
+
+            <!-- 新闻条目5 -->
+            <article class="news-item" data-category="activity">
+                <div class="news-img">
+                    <img src="images/news/news5.jpg" alt="志愿者招募">
+                </div>
+                <div class="news-content">
+                    <h2><a href="news-detail5.html">2025年度江西省图书馆志愿者招募公告</a></h2>
+                    <p class="news-meta">发布时间：2025-02-18 | 分类：活动通知</p>
+                    <p class="news-summary">为更好地服务广大读者，江西省图书馆现面向社会公开招募2025年度志愿者。本次招募将选拔100名志愿者，参与图书整理、读者引导、活动协助等工作...</p>
+                    <a href="news-detail5.html" class="read-more">阅读全文 →</a>
+                </div>
+            </article>
+        </section>
+
+        <section class="pagination">
+            <button class="page-btn active">1</button>
+            <button class="page-btn">2</button>
+            <button class="page-btn">3</button>
+            <span>...</span>
+            <button class="page-btn">5</button>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <p>江西省图书馆 © 2025 版权所有</p>
+            <p>地址：南昌市东湖区洪都北大道96号</p>
+        </div>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/dom.js"></script>
+    <script src="js/page/news.js"></script>
+</body>
+</html>
