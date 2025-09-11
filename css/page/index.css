@@ -1,0 +1,82 @@
+/* 首页轮播图 */
+.banner {
+    height: 400px;
+    background: linear-gradient(135deg, var(--secondary-color), #e6f0ff);
+    margin-bottom: 2rem;
+    overflow: hidden;
+}
+
+.banner-slides {
+    height: 100%;
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+/* 热门图书区域 */
+.hot-books {
+    max-width: 1200px;
+    margin: 0 auto 2rem;
+    padding: 0 1rem;
+}
+
+.book-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.book-item {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.book-item:hover {
+    transform: translateY(-5px);
+}
+
+.book-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.book-info {
+    padding: 1rem;
+}
+
+.book-info h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.book-info p {
+    color: var(--light-text);
+    font-size: 0.9rem;
+}
+
+/* 公告区域 */
+.announcement {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.announcement ul {
+    list-style: none;
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.announcement li {
+    padding: 0.8rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.announcement li:last-child {
+    border-bottom: none;
+}
