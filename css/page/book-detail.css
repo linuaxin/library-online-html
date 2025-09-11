@@ -1,0 +1,292 @@
+/* 图书详情页样式 */
+.book-detail-container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.book-detail-header {
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.book-detail-header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.breadcrumb {
+    color: var(--light-text);
+    margin-bottom: 1rem;
+}
+
+.breadcrumb a {
+    color: var(--light-text);
+}
+
+.breadcrumb span {
+    margin: 0 0.5rem;
+}
+
+.book-main-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.book-cover {
+    flex: 0 0 260px;
+}
+
+.book-cover img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.book-basic-info {
+    flex: 1;
+    min-width: 300px;
+}
+
+.book-title {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.book-author {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+}
+
+.book-meta {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.meta-item {
+    display: flex;
+}
+
+.meta-label {
+    flex: 0 0 100px;
+    color: var(--light-text);
+}
+
+.meta-value {
+    flex: 1;
+}
+
+.book-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.action-btn {
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.borrow-btn {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+}
+
+.collect-btn {
+    background-color: white;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+.share-btn {
+    background-color: #f5f5f5;
+    color: var(--text-color);
+    border: none;
+}
+
+.book-availability {
+    background-color: var(--secondary-color);
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.availability-title {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.availability-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.availability-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.available {
+    color: #28a745;
+}
+
+.unavailable {
+    color: #dc3545;
+}
+
+.book-detail-sections {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.book-description {
+    flex: 3;
+    min-width: 300px;
+}
+
+.book-side-info {
+    flex: 1;
+    min-width: 300px;
+}
+
+.section-title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.description-content {
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.catalog-list {
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.catalog-chapter {
+    margin-bottom: 0.5rem;
+    padding-left: 1rem;
+    position: relative;
+}
+
+.catalog-chapter::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: var(--primary-color);
+}
+
+.book-comments {
+    margin-top: 3rem;
+}
+
+.comment-item {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.comment-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.comment-author {
+    font-weight: bold;
+}
+
+.comment-date {
+    color: var(--light-text);
+    font-size: 0.9rem;
+}
+
+.comment-content {
+    line-height: 1.6;
+}
+
+.comment-rating {
+    color: #ffc107;
+    margin-top: 0.5rem;
+}
+
+.related-books {
+    margin-top: 3rem;
+}
+
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.related-book-item {
+    text-align: center;
+}
+
+.related-book-cover {
+    height: 200px;
+    margin-bottom: 0.5rem;
+}
+
+.related-book-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.related-book-title {
+    font-weight: 500;
+    margin-bottom: 0.3rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.related-book-author {
+    font-size: 0.9rem;
+    color: var(--light-text);
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+    .book-cover {
+        margin: 0 auto;
+    }
+    
+    .book-meta {
+        grid-template-columns: 1fr;
+    }
+    
+    .book-actions {
+        flex-direction: column;
+    }
+    
+    .action-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
